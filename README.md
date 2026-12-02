@@ -11,3 +11,8 @@ It writes a single dramatic line to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`, fal
 Run it with `python3 main.py`, then read the one-line performance in `entry.txt`.
 
 Built for the make.fun bounty: https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3
+
+
+[![make.fun · u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/prima1999/drama-queen-houseplant-entry-2/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/prima1999/drama-queen-houseplant-entry-2/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
